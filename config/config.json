@@ -1,0 +1,11 @@
+{
+  "debounce_seconds": 3,
+  "poll_interval_seconds": 1,
+  "progress_refresh_seconds": 1,
+  "default_log_lines": 50,
+  "retry_backoff_seconds": 5,
+  "max_retries": 10,
+  "conflict_policy": "keep-both",
+  "rclone_remote_prefix": "google-drive:machines/{hostname}",
+  "sync_pairs": []
+}

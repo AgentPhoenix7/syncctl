@@ -1,0 +1,9 @@
+*.tmp
+*.temp
+*.swp
+*.swx
+*~
+.git/**
+__pycache__/**
+.venv/**
+node_modules/**
